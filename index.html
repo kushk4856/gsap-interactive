@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velos - GSAP + Tailwind (Compiled)</title>
+    <link href="./dist/output.css" rel="stylesheet" />
+  </head>
+  <body class="overflow-x-hidden bg-gray-50 font-funnel scroll-smooth">
+    <!-- ========================================
+       NAVIGATION BAR
+       ======================================== -->
+    <nav
+      class="fixed top-0 left-0 right-0 bg-slate-900 text-white py-3 md:py-4 px-4 md:px-6 z-50 shadow-lg"
+    >
+      <div class="container mx-auto flex justify-between items-center">
+        <div class="text-xl md:text-2xl font-bold">VELOS™</div>
+        <div class="hidden lg:flex gap-6 text-sm">
+          <a href="#" class="hover:text-gray-300 transition">HOME</a>
+          <a href="#" class="hover:text-gray-300 transition">PAGES</a>
+          <a href="#" class="hover:text-gray-300 transition">ABOUT</a>
+          <a href="#" class="hover:text-gray-300 transition">CASES</a>
+          <a href="#" class="hover:text-gray-300 transition">SERVICES</a>
+          <a href="#" class="hover:text-gray-300 transition">BLOG</a>
+        </div>
+        <button
+          class="bg-white text-black px-4 md:px-6 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition"
+        >
+          GET IN TOUCH
+        </button>
+      </div>
+    </nav>
+
+    <!-- ========================================
+       HERO SECTION
+       ======================================== -->
+    <section
+      class="md:min-h-screen flex items-center justify-center  pt-20 md:pt-24 px-4"
+    >
+      <div class="container mx-auto text-center">
+        <!-- Rating Badge -->
+        <div class="flex justify-center mb-6 md:mb-8">
+          <div
+            class="bg-white px-4 py-2 rounded-full shadow-sm flex items-center gap-2 border border-gray-200"
+          >
+            <div class="flex gap-0.5">
+              <span class="text-black text-xs">★</span>
+              <span class="text-black text-xs">★</span>
+              <span class="text-black text-xs">★</span>
+              <span class="text-black text-xs">★</span>
+              <span class="text-black text-xs">★</span>
+            </div>
+            <span class="text-black text-sm font-normal"
+              >Rated 4.90/5 from 175+ reviews</span
+            >
+          </div>
+        </div>
+
+        <!-- Main Heading -->
+        <h1
+          class="text-[36px] leading-[44px] sm:text-[48px] sm:leading-[56px] md:text-[60px] md:leading-[68px] lg:text-[72px] lg:leading-[80px] xl:text-[78px] xl:leading-[92px] font-normal text-black text-center mb-8 md:mb-12 px-4"
+        >
+          Velos crafts bold brands<br />
+          and <span class="text-gray-400">digital experiences.</span>
+        </h1>
+
+        <!-- CTA Button -->
+        <div class="flex justify-center mb-12 md:mb-20">
+          <button
+            class="bg-black text-white px-8 py-4 rounded-full text-base font-medium hover:bg-gray-800 transition shadow-lg"
+          >
+            GET IN TOUCH
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+       CARDS SECTION - GRID + FLEX HYBRID
+       ======================================== -->
+    <section
+      class="relative "
+      style="perspective: 2000px; perspective-origin: center"
+    >
+      <div class="relative py-8 md:py-24" id="cardsWrapper">
+        <!-- 3-Column Grid Container (Left | Middle | Right) -->
+        <div
+          class="relative max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-4"
+          id="cardsSticky"
+        >
+          <!-- ===== COLUMN 1 - LEFT (Card 1) ===== -->
+          <div
+            class="h-[400] md:h-[650px] will-change-transform"
+            style="transform-style: preserve-3d"
+            id="card1"
+          >
+            <div
+              class="relative rounded-2xl overflow-hidden shadow-2xl bg-white h-full"
+            >
+              <img
+                src="images/card3.png"
+                alt="Team"
+                class="w-full h-full object-cover"
+              />
+              <div
+                class="absolute top-6 left-6 bg-gray-700 bg-opacity-90 px-4 py-3 rounded-lg"
+              >
+                <p class="text-white text-4xl font-bold">150%</p>
+                <p class="text-white text-sm">
+                  Solutions for Modern<br />Problems
+                </p>
+              </div>
+              <button
+                class="absolute bottom-6 left-6 bg-white px-6 py-3 rounded-full text-base font-medium hover:bg-gray-100 transition shadow-lg"
+              >
+                SEE PROJECT
+              </button>
+            </div>
+          </div>
+
+          <!-- ===== COLUMN 2 - MIDDLE (Flex with Card 2 & Card 3) ===== -->
+          <div class="flex flex-col gap-4">
+            <!-- Card 2 - Top -->
+            <div
+              class="h-[315px] will-change-transform"
+              style="transform-style: preserve-3d"
+              id="card2"
+            >
+              <div
+                class="relative rounded-2xl overflow-hidden shadow-2xl bg-black h-full"
+              >
+                <img
+                  src="images/card4.jpg"
+                  alt="City"
+                  class="w-full h-full object-cover opacity-60"
+                />
+              </div>
+            </div>
+
+            <!-- Card 3 - Bottom -->
+
+            <div
+              class="h-[315px] will-change-transform"
+              style="transform-style: preserve-3d"
+              id="card3"
+            >
+              <div
+                class="relative rounded-2xl overflow-hidden shadow-2xl bg-slate-700 h-full"
+              >
+                <!-- <img
+                  src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=600&fit=crop"
+                  alt="Workspace"
+                  class="w-full h-full object-cover opacity-70"
+                /> -->
+
+                <div
+                  class="relative w-full h-full bg-black p-8 flex items-start justify-start overflow-hidden"
+                >
+                  <!-- Quote Text -->
+                  <div class="top-10 left-10 max-w-xl">
+                    <p
+                      class="text-gray-400 text-xl md:text-2xl lg:text-3xl font-light leading-tight"
+                    >
+                      <span class="text-gray-500">"</span>Project Delta enhances
+                      life through smarter cities.<span class="text-gray-500"
+                        >"</span
+                      >
+                    </p>
+                  </div>
+
+                  <!-- Play Video Button -->
+                  <div class="absolute bottom-12 left-10">
+                    <button
+                      class="flex items-center gap-4 px-8 py-4 bg-gray-700 bg-opacity-80 hover:bg-opacity-100 rounded-full transition-all duration-300 group"
+                    >
+                      <!-- Play Icon -->
+                      <svg
+                        class="w-6 h-6 text-white"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+
+                      <!-- Button Text -->
+                      <span class="text-white text-lg font-normal tracking-wide"
+                        >Play Video</span
+                      >
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== COLUMN 3 - RIGHT (Flex with Card 4 & Card 5) ===== -->
+          <div class="flex flex-col gap-4">
+            <!-- Card 4 - Top -->
+            <div
+              class="h-[390px] will-change-transform"
+              style="transform-style: preserve-3d"
+              id="card4"
+            >
+              <div
+                class="relative rounded-2xl overflow-hidden shadow-2xl bg-slate-800 h-full"
+              >
+                <img
+                  src="images/card2.png"
+                  alt="Business"
+                  class="w-full h-full object-cover"
+                />
+                <div
+                  class="absolute top-4 right-4 bg-white px-3 py-2 rounded-lg flex items-center gap-2 shadow-md"
+                >
+                  <span class="text-yellow-500 text-sm">★★★★★</span>
+                </div>
+                <div class="absolute bottom-1/4 left-6 right-6 text-white">
+                  <p class="text-xl font-bold leading-tight">
+                    "Smart ideas, beautiful execution. Velos delivers every
+                    single time."
+                  </p>
+                </div>
+                <button
+                  class="absolute bottom-6 left-6 bg-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-gray-100 transition shadow-lg"
+                >
+                  SEE PROJECT
+                </button>
+              </div>
+            </div>
+
+            <!-- Card 5 - Bottom -->
+            <div
+              class="h-[240px] will-change-transform"
+              style="transform-style: preserve-3d"
+              id="card5"
+            >
+              <div
+                class="relative rounded-2xl overflow-hidden shadow-2xl bg-white h-full"
+              >
+                <img
+                  src="images/card1.png"
+                  alt="Portrait"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+       Stack Cards SECTION
+       ======================================== -->
+    <section
+      class="flex items-center min-h-[150vh] bg-[#060010] justify-center p-4 md:p-8"
+    >
+      <div
+        class="w-full max-w-6xl overflow-hidden border-[#271e37] border-2 mx-auto p-10 lg:p-12 rounded-2xl"
+        style="background-color: #060010"
+      >
+        <div
+          class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center"
+        >
+          <!-- Left Side: Text Content -->
+          <div class="text-center md:pl-16 lg:text-left max-w-[400px]">
+            <h1 class="text-2xl md:text-3xl font-bold text-[#DFDEE0] leading-tight">
+              Card stacks have never looked so good
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 mt-4">
+              Just look at it go!
+            </p>
+          </div>
+
+          <!-- Right Side: Card Animation  -->
+          <div
+            id="card-wrapper"
+            class="relative w-full h-[250px] md:h-[350px] flex items-center -bottom-20 md:-bottom-36 -right-10 md:-right-20 justify-center lg:justify-end"
+          >
+            <div
+              class="absolute origin-center transform-gpu scale-[0.6] sm:scale-75 md:scale-90 lg:scale-100"
+              style="
+                width: 500px;
+                height: 400px;
+                perspective: 900px;
+                transform-style: preserve-3d;
+              "
+            >
+              <!-- Card 1 -->
+              <div
+                class="card flex flex-col absolute top-1/2 left-1/2 rounded-xl overflow-hidden border border-white/10 bg-slate-900/70 backdrop-blur-xl"
+              >
+                <div
+                  class="flex items-center p-3 bg-black/30 border-b border-white/10 text-sm text-gray-300"
+                >
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 15 15"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="mr-2"
+                  >
+                    <path
+                      d="M4.93179 2.43179C5.12642 2.23716 5.44237 2.20336 5.6821 2.34882L12.7302 6.34882C12.97 6.49428 13.0645 6.797 12.919 7.03673C12.7736 7.27646 12.4708 7.371 12.2311 7.22554L5.18301 3.22554C4.94328 3.08008 4.84882 2.77722 4.99428 2.53749L4.93179 2.43179ZM4.81784 12.5375C4.91993 12.2731 5.21579 12.1461 5.47466 12.2452L12.5228 14.7452C12.7816 14.8443 12.9086 15.1402 12.8065 15.4046C12.7044 15.669 12.4086 15.796 12.1497 15.6969L5.10159 13.1969C4.84272 13.0978 4.71573 12.7999 4.81784 12.5375Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                    ></path>
+                  </svg>
+                  Reliable
+                </div>
+                <div
+                  class="flex-grow flex items-center justify-center bg-cover bg-center"
+                  style="
+                    background-image: url('https://images.unsplash.com/photo-1541701494587-cb58502866ab?q=80&w=2070&auto=format&fit=crop');
+                  "
+                >
+                  <span class="text-9xl font-extrabold text-white/80">1</span>
+                </div>
+              </div>
+              <!-- Card 2 -->
+              <div
+                class="card flex flex-col absolute top-1/2 left-1/2 rounded-xl overflow-hidden border border-white/10 bg-slate-900/70 backdrop-blur-xl"
+              >
+                <div
+                  class="flex items-center p-3 bg-black/30 border-b border-white/10 text-sm text-gray-300"
+                >
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 15 15"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="mr-2"
+                  >
+                    <path
+                      d="M5.5 2C5.22386 2 5 2.22386 5 2.5V12.5C5 12.7761 5.22386 13 5.5 13H9.5C9.77614 13 10 12.7761 10 12.5V2.5C10 2.22386 9.77614 2 9.5 2H5.5ZM6 2.5V12.5H9V2.5H6Z"
+                      fill="currentColor"
+                    />
+                    <path
+                      d="M2 5.5C2.27614 5.5 2.5 5.72386 2.5 6V9C2.5 9.27614 2.27614 9.5 2 9.5C1.72386 9.5 1.5 9.27614 1.5 9V6C1.5 5.72386 1.72386 5.5 2 5.5Z"
+                      fill="currentColor"
+                    />
+                    <path
+                      d="M13 5.5C13.2761 5.5 13.5 5.72386 13.5 6V9C13.5 9.27614 13.2761 9.5 13 9.5C12.7239 9.5 12.5 9.27614 12.5 9V6C12.5 5.72386 12.7239 5.5 13 5.5Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                  Customizable
+                </div>
+                <div
+                  class="flex-grow flex items-center justify-center bg-cover bg-center"
+                  style="
+                    background-image: url('https://images.unsplash.com/photo-1541701494587-cb58502866ab?q=80&w=2070&auto=format&fit=crop');
+                  "
+                >
+                  <span class="text-9xl font-extrabold text-white/80">2</span>
+                </div>
+              </div>
+              <!-- Card 3 -->
+              <div
+                class="card flex flex-col absolute top-1/2 left-1/2 rounded-xl overflow-hidden border border-white/10 bg-slate-900/70 backdrop-blur-xl"
+              >
+                <div
+                  class="flex items-center p-3 bg-black/30 border-b border-white/10 text-sm text-gray-300"
+                >
+                  <span class="w-2.5 h-2.5 bg-white rounded-full mr-2"></span>
+                  Smooth
+                </div>
+                <div
+                  class="flex-grow flex items-center justify-center bg-cover bg-center"
+                  style="
+                    background-image: url('https://images.unsplash.com/photo-1541701494587-cb58502866ab?q=80&w=2070&auto=format&fit=crop');
+                  "
+                >
+                  <span class="text-9xl font-extrabold text-white/80">3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+       FOOTER SECTION
+       ======================================== -->
+    <section
+      class="min-h-screen flex items-center justify-center bg-white px-4"
+    >
+      <div class="container mx-auto text-center">
+        <h2 class="text-5xl font-bold mb-6 leading-tight">
+          Velos crafts bold brands<br />
+          <span class="text-gray-400">and digital experiences.</span>
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto px-4">
+          At Velos, we bring ideas to life through strategy, design, and digital
+          innovation.
+        </p>
+      </div>
+    </section>
+
+    <script src="./node_modules/gsap/dist/gsap.min.js"></script>
+    <script src="./node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "gsap-task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "tailwind.config.js",
+   "scripts": {
+    "build:css": "npx tailwindcss -i ./css/style.css -o ./dist/output.css --minify",
+    "watch:css": "npx tailwindcss -i ./css/style.css -o ./dist/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0"
+  }
+}
